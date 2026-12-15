@@ -1,0 +1,57 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Finding solutions by search",
+    "part": "State-space search"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Describing problems as state spaces",
+    "part": "State-space search"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Searching a state space",
+    "part": "State-space search"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Representing problems by reduction",
+    "part": "Problem reduction"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Searching for a solution tree",
+    "part": "Problem reduction"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Proving first-order statements",
+    "part": "Predicate logic"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Getting usable answers from proofs",
+    "part": "Predicate logic"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Searching for predicate-logic proofs",
+    "part": "Predicate logic"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Edition and source notes",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Review: one problem, three representations",
+    "part": "Guide"
+  }
+]
